@@ -1,10 +1,10 @@
 name: Build Kernel for lmi
 
 on:
-  push:
-    branches: [ android15-lineage22-mod ]
-  pull_request:
-    branches: [ android15-lineage22-mod ]
+  # push:
+  #   branches: [ android15-lineage22-mod ]
+  # pull_request:
+  #   branches: [ android15-lineage22-mod ]
   workflow_dispatch:
     inputs:
       variant:
@@ -15,7 +15,7 @@ on:
           - both
           - miui
           - aosp
-        default: both
+        default: aosp
       ksu:
         description: 'Enable KernelSU with SUSFS (BakaSU)'
         required: true
